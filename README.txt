@@ -1,5 +1,7 @@
 MX MORTEM - Story Mode (Godot 4.3+, GL Compatibility renderer)
 
+Single-Player horror game with objectives
+
 RUN: Godot -> Import -> project.godot -> F5.
 EXPORT: Project > Export > Web (preset included, single-threaded so it works on any host).
 
@@ -15,3 +17,5 @@ Chapter 3 uses a fuse box puzzle instead of a keycard. Debug keys: set DEBUG in 
 
 v3: bigger facility with doors (walk into them to open, E to close), X (illusions),
 cutscenes, and a multi-stage Omega chase in chapter 3 with levers, gates and side ambushes.
+
+the itch.io link: https://alphaomega090.itch.io/mx-mortem
